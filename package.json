@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "npm --prefix smartquiz-frontend run start",
+    "dev": "npm --prefix smartquiz-frontend run dev"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "mongoose": "^9.2.4"
+  }
+}
