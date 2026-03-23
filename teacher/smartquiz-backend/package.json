@@ -1,0 +1,37 @@
+{
+  "name": "smartquiz-backend",
+  "version": "1.0.0",
+  "description": "SmartQuiz Backend with Express.js, TypeScript, and MongoDB",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "dev": "nodemon src/app.ts",
+    "seed": "ts-node src/utils/seed.ts",
+    "prod": "npm run build && npm start",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["smartquiz", "express", "typescript", "mongodb"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "cors": "^2.8.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.3.1",
+    "express-validator": "^7.6.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/node": "^20.5.0",
+    "@types/mongoose": "^5.11.97",
+    "@types/cors": "^2.8.13",
+    "@types/bcryptjs": "^2.4.2",
+    "@types/jsonwebtoken": "^9.0.2",
+    "typescript": "^5.1.6",
+    "nodemon": "^3.0.1",
+    "ts-node": "^10.9.1"
+  }
+}
